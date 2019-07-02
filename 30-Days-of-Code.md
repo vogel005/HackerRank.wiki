@@ -9,4 +9,5 @@ Learn if-else statements, recursion, data structures, object-oriented programmin
 * Binary numbers
 * Link List
 * Dictionaries & Maps
-* recursion
+* Recursion
+* Binary tree
