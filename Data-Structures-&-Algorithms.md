@@ -8,5 +8,6 @@ https://www.hackerrank.com/domains/data-structures
 ALGORITHMS
 * Array sum
 * diagonal difference
+
 DATA STRUCTURES
 * 2D array
