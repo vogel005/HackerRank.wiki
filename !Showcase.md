@@ -1,4 +1,4 @@
-# ShowCase
+# DESCRIPTION
 Best examples of my code from within my HackerRank training.
 
 ## LCA.cpp
