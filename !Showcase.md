@@ -2,7 +2,7 @@
 Best examples of my code from within my HackerRank training.
 
 ## LCA.cpp
-`7-16-2019`
+`5-29-2019`
 
 **FROM: Interview Prep>Binary Trees**
 
@@ -21,8 +21,6 @@ Implementing a factorial function, and a probablity combination formula, the cla
 **FROM: 10 Days of Stats**
 
 The Central Limit Theorem is implemented by using Cummulative Distribution Function within a namespace. 
-
-
 
 ## Day7_PearsonCorrelationCoefficient1.cpp
 `7-30-2019`
