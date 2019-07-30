@@ -3,17 +3,15 @@ Best examples of my code from within my HackerRank training.
 
 ## LCA.cpp
 
+**DATE CREATED: 7-16-2019**
+
 **FROM: Interview Prep>Binary Trees**
 
 Basic recursion for finding the least common ancestor within a binary tree.
 
-## Day1_StandardDeviation.cpp
-
-**FROM: 10 Days of Stats**
-
-Shows a class that reads an array that calculates the standard deviation by finding the variance and mean of a series of numbers.
-
 ## Day4_BinomialDistribution1.cpp
+
+**DATE CREATED: 7-16-2019**
 
 **FROM: 10 Days of Stats**
 
@@ -21,6 +19,16 @@ Implementing a factorial function, and a probablity combination formula, the cla
 
 ## Day6_CentralLimitTheorem1.cpp
 
+**DATE CREATED:: 7-22-2019**
+
 **FROM: 10 Days of Stats**
 
 The Central Limit Theorem is implemented by using Cummulative Distribution Function within a namespace. 
+
+## Day7_PearsonCorrelationCoefficient1.cpp
+
+**DATE CREATED: 7-30-2019**
+
+**FROM: 10 Days of Stats**
+
+Using a utility namespace filled with general purpose mathemathical equations, the Pearson Correlation Coefficient is found.
